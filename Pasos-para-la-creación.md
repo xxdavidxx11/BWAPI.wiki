@@ -1,7 +1,12 @@
 # Tópicos Inteligencia Artificial 
 
-## Pertenece a: David Neyra Gutiérrez
-Alumno de Ciencia de la Computación UNSA
+## Características de la Computadora
 
-### Pasos para poder instalar 
+* Marca: Asus
+* Serie: X541U
+* CPU: Intel Core i5-6198DU, up to 2.8GHz
+* Memoria: 4Gb
+* Disco Duro: 500Gb
+* Sistema Operativo: Windows
+* Tarjeta de Video: NVIDIA GEFORCE 920MX
 
