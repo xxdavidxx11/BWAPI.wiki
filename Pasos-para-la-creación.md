@@ -45,3 +45,47 @@
 
 ![Variable de Entorno](https://github.com/davechurchill/ualbertabot/wiki/images/environment.jpg)
 
+## Pasos para compilación git
+1. Descargamos el git de [Ualbertabot](https://github.com/davechurchill/ualbertabot) 
+2. Ingresamos a ualbertabot-master\UAlbertaBot\VisualStudio
+3. Abrimos UAIbertaBot.sln con Visual Studio
+4. Cambiar la forma de compilación a Release
+5. En la barra de menús ingresamos a Build --> Build Solution o (Ctrl+Shift+B)
+6. Generara el archivo ualbertabot-master\UAlbertaBot\bin\UAIbertaBot.dll
+
+## Pasos para compilar ExampleAIModule
+1. Ingresamos a la carpeta donde Instalamos BWAPI 
+2. Abrimos BWAPI\ExampleAIModule\ExampleAIModule.vcxproj con Visual Studio
+3. Cambiar la forma de compilación a Release
+4. En la barra de menús ingresamos a Build --> Build Solution o (Ctrl+Shift+B)
+5. Generara el archivo BWAPI\Release\ExampleAIModule.dll
+
+## Pasos para configurar StarCraft
+1. Ingresamos donde instalamos StarCraft 1.16.1
+2. Ingresamos a la carpeta bwapi-data
+3. Creamos la carpeta AI
+4. Copiamos dentro de la Carpeta AI el archivo ExampleAIModule.dll
+5. Copiamos dentro de la Carpeta AI el archivo UAIbertaBot_Config.txt el cual encontramos en ualbertabot-master\UAlbertaBot
+
+## Correr el Proyecto 
+1. Vamos a BWAPI\Chaoslauncher
+2. Ejecutamos como administrador Chaoslauncher.exe
+3. Seleccionamos BWAPI 4.1.2 Injector [RELEASE]
+4. Hacemos click en el boton Config
+5. En el archivo que se abrirá modificamos la variable ai
+ai = (Ruta)\BWAPI\ualbertabot-master\UAlbertaBot\bin\UAlbertaBot.dll
+ai_dbg = bwapi-data/AI/ExampleAIModuled.dll
+6. Hacemos click en el boton Start
+
+![Chaoslauncher](https://github.com/xxdavidxx11/BWAPI/blob/master/imagenes/Chaoslauncher.png)
+
+7. Se abrira el Starcraft y Singler Player --> Expansion --> Creamos nombre --> Custom Game --> Seleccionamos un mapa --> Aceptamos
+8. Starcraft correrá con el bot que creamos
+
+![Chaoslauncher](https://github.com/xxdavidxx11/BWAPI/blob/master/imagenes/Chaoslauncher.png)
+
+## Puesta en Marcha
+
+![Chaoslauncher](https://github.com/xxdavidxx11/BWAPI/blob/master/imagenes/sc1.png)
+
+![Chaoslauncher](https://github.com/xxdavidxx11/BWAPI/blob/master/imagenes/sc2.png)
